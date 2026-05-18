@@ -1,0 +1,12 @@
+body {
+  background: #0d0d0d;
+  color: #e0e0e0;
+  font-family: monospace;
+  text-align: center;
+  padding-top: 20px;
+}
+
+canvas {
+  border: 2px solid #ff6b6b;
+  margin-top: 10px;
+}
