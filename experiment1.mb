@@ -1,1 +1,5 @@
+#Experiment 1 Control Panel
 
+This version is just a really simple control panel. There’s a square in the middle and two text “buttons” at the bottom. One button says invert, which flips the background between white and black. The other says bigger, and every time you click it the square gets a bit larger.
+
+[Control Panel Basic](/experiment1/index.html)
