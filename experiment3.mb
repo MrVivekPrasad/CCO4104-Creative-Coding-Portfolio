@@ -1,1 +1,18 @@
+# Experiment 3 Car (Matter.js)
+
+Basic car with physics  
+This version is a basic car physics test using Matter.js. There’s a car body with two wheels connected by constraints, and a long ground with a road drawn on it. You can drive the car left and right with the arrow keys, and the wheels spin using angular velocity. The background has a simple gradient and there’s a little speed and angle display, so it feels like a basic driving scene.
+
+[Basic car Physics](/experiment3.1/index.html)
+
+Ramp+Boost
+Here I added a ramp so the car can drive up and do a small jump. The car still has two wheels and the same controls but now there’s also a boost when you hold the space bar which makes it go faster. The ground is simpler and everything is drawn in black and white rectangles and circles. It’s mainly about testing how the car behaves when it hits a ramp and leaves the ground.
+
+[Ramp and Boost](/experiment3.2/index.html)
+
+ Bumpy road + gravity toggle + flip  
+The final version turns it into more of a little physics playground. The car drives over a bumpy road made from several tilted rectangles, so it shakes around more. You can press G to turn gravity on and off, F to flip the car upright if it rolls over, and R to reset the whole scene. It still looks quite minimal, but the extra controls make it feel more interactive and experiment
+
+[Final](/experiment3.3/index.html)
+
 
