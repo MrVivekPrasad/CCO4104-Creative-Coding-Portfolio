@@ -1,1 +1,17 @@
+# Experiment 2 one key game
 
+
+Basic race  
+This is a very simple two player race. Player 1 moves their square with the A key and Player 2 uses the L key. Both players race to the right towards a finish line and when one of them reaches it a message shows who won. There are no obstacles or extras here, just a basic button mashing race.
+
+[One key Gmae Basic](experiment2.1/index.html)
+
+Obstacles + start screen  
+In this version I added obstacles in the middle of the track and a simple “Press SPACE to start” message. Once the game starts, both players still move with A and L but if they hit an obstacle they get pushed back a little bit. It doesn’t fully block them, it just slows them down so it feels a bit more challenging. The first player to reach the finish still wins and the message changes to show that.
+
+[Start Screen and Obstacles](/experiment2.2/index.html)
+
+Boosts, trails + soft pushback  
+This final version adds more personality to the race. There are now boost zones that can speed you up a bit and also give a tiny pushback so it doesn’t feel too clean. I also added trails behind each player using lines so you can see how far they’ve travelled. The controls are still just A and L, but the boosts and trails make it feel more like a proper little game.
+
+[Final Key Game](/experiment2.3/index.html)
