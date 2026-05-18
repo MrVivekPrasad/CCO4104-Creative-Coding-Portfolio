@@ -3,3 +3,13 @@
 This version is just a really simple control panel. There’s a square in the middle and two text “buttons” at the bottom. One button says invert, which flips the background between white and black. The other says bigger, and every time you click it the square gets a bit larger.
 
 [Control Panel Basic](/experiment1/index.html)
+
+Slider + rotate button  
+Here I started to make the control panel a bit more interactive. I added a slider at the top that changes the size of the square smoothly instead of just jumping bigger. There are still two text buttons: invert to flip the background and rotate to spin the square a little each time you click it. It’s basically the same idea as 1.1 but with more control over size and some rotation.
+
+[Slider and Rotate Button](/experiment1.2/index.html)
+
+Keyboard shortcuts + auto mode  
+In this version I removed the buttons and used keyboard controls instead. Pressing I inverts the background, R rotates the square, and G turns an auto mode on and off. When auto mode is on, the square slowly rotates by itself and its size pulses using sin() so it feels more alive. It still stays black and white, but the interaction feels more like a little tool than just buttons.
+
+[Final](/experiment1.3/index.html)
